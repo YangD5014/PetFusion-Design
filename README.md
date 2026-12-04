@@ -25,7 +25,7 @@ PETA 宠物智能穿戴 App 高保真交互原型，采用 **Color Bento（彩�
 ## 目录结构
 
 ```
-PrototypeV2/
+.
 ├── index.html
 ├── 首页.html / 健康.html / 回看.html / 社交.html / 我的.html
 ├── 地图.html / 启动页.html
@@ -45,7 +45,6 @@ PrototypeV2/
 ## 本地预览
 
 ```bash
-cd PrototypeV2
 python3 -m http.server 8080
 ```
 
@@ -61,4 +60,4 @@ https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/
 
 ## 部署
 
-线上预览：http://124.222.169.94:2000/UI/
+线上预览：https://124.222.169.94:2000/UI/
