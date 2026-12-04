@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>PETA · 宠影孪生</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/bento.css">
+</head>
+<body>
+<div class="screen no-tab" style="display:flex;flex-direction:column;min-height:100vh">
+  <main class="page" style="flex:1;justify-content:space-between;gap:16px;padding-top:22px">
+
+    <div>
+      <!-- 品牌 -->
+      <div class="spread" style="padding:2px">
+        <div class="row" style="--gap:9px">
+          <span style="width:34px;height:34px;border-radius:11px;background:#121214;color:#fff;display:flex;align-items:center;justify-content:center">
+            <i data-icon="paw" class="is-sm"></i>
+          </span>
+          <div class="stack" style="--gap:0">
+            <b style="font-size:14px;letter-spacing:.02em;text-transform:uppercase">PETA</b>
+            <span class="t-caption" style="font-size:10px;letter-spacing:.06em">宠影孪生</span>
+          </div>
+        </div>
+        <button class="icon-btn" aria-label="菜单"><i data-icon="menu"></i></button>
+      </div>
+
+      <!-- 故事进度 -->
+      <div class="row" style="--gap:5px;margin-top:16px" id="progress">
+        <i style="flex:1;height:4px;border-radius:999px;background:#121214"></i>
+        <i style="flex:1;height:4px;border-radius:999px;background:#d3d3cf"></i>
+        <i style="flex:1;height:4px;border-radius:999px;background:#d3d3cf"></i>
+        <i style="flex:1;height:4px;border-radius:999px;background:#d3d3cf"></i>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <div id="hero" style="position:relative;border-radius:32px;background:linear-gradient(140deg,#b4a7f8 0%,#9e8ef2 100%);min-height:330px;padding:22px 20px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer">
+      <div style="position:relative;z-index:2;max-width:66%">
+        <span class="pill" style="background:rgba(255,255,255,.42)"><i data-icon="sparkles" class="is-sm"></i>数字孪生</span>
+        <h1 id="slide-title" style="font-size:32px;font-weight:800;line-height:1.08;letter-spacing:-.035em;margin-top:10px">智能孪生<br>为爱续航</h1>
+        <p id="slide-sub" class="t-caption" style="font-size:12px;margin-top:8px;color:rgba(18,18,20,.68)">Digital Twin, Love Endures</p>
+      </div>
+
+      <div id="hero-photo" style="position:absolute;right:-14px;bottom:-8px;width:196px;height:236px;border-radius:28px 28px 0 0;overflow:hidden;border:4px solid rgba(255,255,255,.45);border-bottom:0;box-shadow:-18px 10px 40px -18px rgba(48,32,120,.6)">
+        <img id="slide-img" src="https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_card_background.jpg" alt="Luna" style="width:100%;height:100%;object-fit:cover">
+      </div>
+
+      <!-- 浮动实时卡 -->
+      <div style="position:absolute;right:18px;top:70px;z-index:3;background:#fff;border-radius:16px;padding:9px 12px;display:flex;align-items:center;gap:8px;box-shadow:0 14px 26px -12px rgba(48,32,120,.5)">
+        <span style="width:30px;height:30px;border-radius:50%;background:#fde8e8;display:flex;align-items:center;justify-content:center;color:#e5484d"><i data-icon="heart" class="is-sm is-fill"></i></span>
+        <div class="stack" style="--gap:0">
+          <span style="font-size:9px;font-weight:600;color:var(--muted)">实时心率</span>
+          <b style="font-size:13px;letter-spacing:-.01em">96 bpm</b>
+        </div>
+      </div>
+    </div>
+
+    <!-- 能力便当格 -->
+    <div class="grid-3">
+      <div class="panel p-white" style="padding:13px 11px;display:flex;flex-direction:column;gap:9px;min-height:96px">
+        <span class="icon-btn" style="width:32px;height:32px;background:#ece9fb;color:#5a46d8"><i data-icon="paw" class="is-sm"></i></span>
+        <div class="stack" style="--gap:1px"><b style="font-size:12px">数字孪生</b><span style="font-size:9.5px;color:var(--muted);line-height:1.35">3D 还原每个姿态</span></div>
+      </div>
+      <div class="panel p-green" style="padding:13px 11px;display:flex;flex-direction:column;gap:9px;min-height:96px">
+        <span class="icon-btn" style="width:32px;height:32px;background:rgba(255,255,255,.5);color:#121214"><i data-icon="shield" class="is-sm"></i></span>
+        <div class="stack" style="--gap:1px"><b style="font-size:12px">健康守护</b><span style="font-size:9.5px;opacity:.68;line-height:1.35">7×24 体征监测</span></div>
+      </div>
+      <div class="panel p-yellow" style="padding:13px 11px;display:flex;flex-direction:column;gap:9px;min-height:96px">
+        <span class="icon-btn" style="width:32px;height:32px;background:rgba(255,255,255,.45);color:#121214"><i data-icon="people" class="is-sm"></i></span>
+        <div class="stack" style="--gap:1px"><b style="font-size:12px">社交连接</b><span style="font-size:9.5px;opacity:.68;line-height:1.35">遇见附近伙伴</span></div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="stack" style="--gap:12px">
+      <a class="btn is-ink is-block" href="首页.html" style="height:54px;font-size:15px">
+        开始体验<i data-icon="arrowRight" class="is-sm"></i>
+      </a>
+      <div class="row center" style="--gap:6px">
+        <span style="font-size:10px;color:var(--muted);letter-spacing:.04em">PETA HK LIMITED</span>
+        <i style="width:3px;height:3px;border-radius:50%;background:#b5b5b1"></i>
+        <span style="font-size:10px;color:var(--muted);letter-spacing:.04em">CURATED BY PETA</span>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="js/bento.js"></script>
+<script>
+  const slides = [
+    {
+      title: '智能孪生<br>为爱续航',
+      sub: 'Digital Twin, Love Endures',
+      img: 'https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_card_background.jpg'
+    },
+    {
+      title: '数字守护<br>朝夕相伴',
+      sub: 'Smart Guardian, Forever by Side',
+      img: 'https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_luna_playing.jpg'
+    },
+    {
+      title: '具身智能<br>硬件守护',
+      sub: 'Embodied Intelligence, Hardware Guardianship',
+      img: 'https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_rocky_sleeping.jpg'
+    },
+    {
+      title: '一切精彩<br>尽在 PETA',
+      sub: 'To Start',
+      img: 'https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_mypet.jpg'
+    }
+  ];
+  let idx = 0;
+  const titleEl = document.getElementById('slide-title');
+  const subEl = document.getElementById('slide-sub');
+  const imgEl = document.getElementById('slide-img');
+  const bars = document.querySelectorAll('#progress i');
+  const hero = document.getElementById('hero');
+
+  function render() {
+    const s = slides[idx];
+    titleEl.style.opacity = 0;
+    subEl.style.opacity = 0;
+    imgEl.style.opacity = 0;
+    setTimeout(() => {
+      titleEl.innerHTML = s.title;
+      subEl.textContent = s.sub;
+      imgEl.src = s.img;
+      titleEl.style.transition = 'opacity .35s ease';
+      subEl.style.transition = 'opacity .35s ease';
+      imgEl.style.transition = 'opacity .35s ease';
+      titleEl.style.opacity = 1;
+      subEl.style.opacity = 1;
+      imgEl.style.opacity = 1;
+    }, 160);
+    bars.forEach((b, i) => {
+      b.style.background = i <= idx ? '#121214' : '#d3d3cf';
+    });
+  }
+
+  let startX = 0;
+  hero.addEventListener('click', (e) => {
+    if (e.clientX < 0) return;
+    idx = (idx + 1) % slides.length;
+    render();
+  });
+  hero.addEventListener('touchstart', (e) => { startX = e.changedTouches[0].clientX; }, { passive: true });
+  hero.addEventListener('touchend', (e) => {
+    const dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 40) {
+      idx = dx < 0 ? (idx + 1) % slides.length : (idx - 1 + slides.length) % slides.length;
+      render();
+    }
+  }, { passive: true });
+</script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>PETA · 宠物瞬间</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/bento.css">
+<style>
+  .map-card{position:relative;height:206px;background:#e2e6da}
+  .map-card .marker{position:absolute;display:flex;flex-direction:column;align-items:center;gap:4px;transform:translate(-50%,-50%)}
+  .map-card .pin{position:relative;width:44px;height:44px;border-radius:50%;border:3px solid #fff;overflow:hidden;box-shadow:0 8px 16px -6px rgba(0,0,0,.35)}
+  .map-card .pin img{width:100%;height:100%;object-fit:cover}
+  .map-card .dot{position:absolute;right:1px;bottom:1px;width:11px;height:11px;border-radius:50%;border:2px solid #fff}
+  .map-card .marker b{font-size:10px;font-weight:700;background:#fff;padding:2px 7px;border-radius:999px;box-shadow:0 4px 10px -4px rgba(0,0,0,.3);white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="screen">
+  <main class="page">
+
+    <!-- 顶栏 -->
+    <div class="spread" style="padding:2px">
+      <div class="stack" style="--gap:1px">
+        <h1 style="font-size:26px;font-weight:800;letter-spacing:-.03em">宠物瞬间</h1>
+        <span class="t-caption" style="font-size:11.5px">和 2,453 位铲屎官一起分享</span>
+      </div>
+      <div class="row" style="--gap:8px">
+        <button class="icon-btn" aria-label="搜索"><i data-icon="search"></i></button>
+        <button class="icon-btn is-ink" aria-label="发布"><i data-icon="plus"></i></button>
+      </div>
+    </div>
+
+    <!-- 附近地图卡片 -->
+    <div class="panel p-white" style="padding:0;overflow:hidden;border-radius:28px">
+      <div class="map-card">
+        <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%">
+          <rect width="400" height="240" fill="#e2e6da"/>
+          <path d="M-20 162 C 80 132, 150 182, 230 150 S 360 132, 430 172" stroke="#bcd8ea" stroke-width="26" fill="none"/>
+          <path d="M-20 162 C 80 132, 150 182, 230 150 S 360 132, 430 172" stroke="#cfe6f3" stroke-width="14" fill="none"/>
+          <polygon points="30,16 150,6 176,66 78,98 18,66" fill="#cfe6b0"/>
+          <polygon points="284,148 392,138 400,224 298,232" fill="#cfe6b0"/>
+          <g stroke="#ffffff" stroke-width="9" stroke-linecap="round">
+            <path d="M18 78 L384 58"/>
+            <path d="M78 -10 L108 250"/>
+            <path d="M302 -10 L272 250"/>
+          </g>
+          <g stroke="#f4f5ee" stroke-width="5" stroke-linecap="round">
+            <path d="M-10 196 L400 182"/>
+            <path d="M192 -10 L180 250"/>
+          </g>
+          <g fill="#d8ddcd">
+            <rect x="214" y="92" width="36" height="28" rx="6"/>
+            <rect x="130" y="118" width="30" height="38" rx="6"/>
+            <rect x="330" y="196" width="40" height="26" rx="6"/>
+          </g>
+        </svg>
+
+        <div style="position:absolute;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:center">
+          <span class="badge" style="background:#fff;color:#121214;box-shadow:0 6px 14px -6px rgba(0,0,0,.25)"><span class="pulse-dot" style="background:#34c759"></span>附近 8 位伙伴</span>
+          <a class="icon-btn" href="地图.html" aria-label="打开地图" style="width:34px;height:34px;background:#d8ee2e;color:#121214"><i data-icon="location" class="is-sm"></i></a>
+        </div>
+
+        <div class="marker" style="left:26%;top:36%">
+          <div class="pin"><img src="https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_luna_playing.jpg" alt="Charlie"><span class="dot" style="background:#34c759"></span></div>
+          <b>Charlie</b>
+        </div>
+        <div class="marker" style="left:74%;top:32%">
+          <div class="pin"><img src="https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_card_background.jpg" alt="Bella"><span class="dot" style="background:#34c759"></span></div>
+          <b>Bella</b>
+        </div>
+        <div class="marker" style="left:48%;top:44%">
+          <div class="pin" style="width:50px;height:50px;border-color:#d8ee2e;border-width:4px">
+            <img src="https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_mypet.jpg" alt="Luna">
+            <span class="dot" style="background:#34c759"></span>
+          </div>
+          <b style="background:#d8ee2e">Luna · 散步中</b>
+        </div>
+
+        <a href="地图.html" style="position:absolute;left:12px;right:12px;bottom:12px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-radius:18px;padding:9px 12px;display:flex;align-items:center;gap:10px;box-shadow:0 8px 18px -10px rgba(0,0,0,.25)">
+          <span class="icon-btn" style="width:34px;height:34px;background:#ece9fb;color:#5a46d8"><i data-icon="walk" class="is-sm"></i></span>
+          <div class="grow stack" style="--gap:0">
+            <b style="font-size:11.5px">大沙河公园 · 3 位好友在附近</b>
+            <span class="t-caption" style="font-size:10px">距你 320 米 · 遛狗热门</span>
+          </div>
+          <span class="badge badge-ink" style="font-size:10px">查看地图</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 每日故事 -->
+    <div class="spread" style="padding:0 2px">
+      <span class="t-label" style="font-size:11px">每日故事</span>
+      <span style="font-size:12px;font-weight:650;color:var(--muted)">查看全部</span>
+    </div>
+    <div class="hscroll" style="padding-top:0">
+      <div class="stack center" style="--gap:6px;flex:none;width:68px">
+        <div style="width:64px;height:64px;border-radius:50%;padding:3px;background:repeating-linear-gradient(45deg,#d8ee2e,#d8ee2e 6px,#e8e8e6 6px,#e8e8e6 12px)">
+          <div style="width:100%;height:100%;border-radius:50%;background:var(--bg);padding:2px">
+            <div class="avatar img-cover" style="--size:52px;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_mypet.jpg')"></div>
+          </div>
+        </div>
+        <span style="font-size:10.5px;font-weight:600">我的故事</span>
+      </div>
+      <div class="stack center" style="--gap:6px;flex:none;width:68px">
+        <div style="width:64px;height:64px;border-radius:50%;padding:3px;background:linear-gradient(135deg,#e5b354,#f2a6d8)">
+          <div style="width:100%;height:100%;border-radius:50%;background:var(--bg);padding:2px">
+            <div class="avatar img-cover" style="--size:52px;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_luna_playing.jpg')"></div>
+          </div>
+        </div>
+        <span style="font-size:10.5px;font-weight:600">Max</span>
+      </div>
+      <div class="stack center" style="--gap:6px;flex:none;width:68px">
+        <div style="width:64px;height:64px;border-radius:50%;padding:3px;background:linear-gradient(135deg,#a8ccf8,#d8ee2e)">
+          <div style="width:100%;height:100%;border-radius:50%;background:var(--bg);padding:2px">
+            <div class="avatar img-cover" style="--size:52px;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_card_background.jpg')"></div>
+          </div>
+        </div>
+        <span style="font-size:10.5px;font-weight:600">Bella</span>
+      </div>
+      <div class="stack center" style="--gap:6px;flex:none;width:68px">
+        <div style="width:64px;height:64px;border-radius:50%;padding:3px;background:linear-gradient(135deg,#a79cf4,#f2a6d8)">
+          <div style="width:100%;height:100%;border-radius:50%;background:var(--bg);padding:2px">
+            <div class="avatar img-cover" style="--size:52px;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_mypet.jpg')"></div>
+          </div>
+        </div>
+        <span style="font-size:10.5px;font-weight:600">Charlie</span>
+      </div>
+      <div class="stack center" style="--gap:6px;flex:none;width:68px">
+        <div style="width:64px;height:64px;border-radius:50%;padding:3px;background:#dcdcd8">
+          <div style="width:100%;height:100%;border-radius:50%;background:var(--bg);padding:2px">
+            <div class="avatar img-cover" style="--size:52px;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_rocky_sleeping.jpg');opacity:.6"></div>
+          </div>
+        </div>
+        <span style="font-size:10.5px;font-weight:600;color:var(--muted)">Coco</span>
+      </div>
+    </div>
+
+    <!-- 动态 1 -->
+    <article class="panel p-white" style="padding:0;overflow:hidden;border-radius:28px">
+      <div class="spread" style="padding:14px 16px">
+        <div class="row" style="--gap:10px">
+          <div class="avatar img-cover" style="--size:40px;border:1.5px solid #eee;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/owner_sarah.jpg')"></div>
+          <div class="stack" style="--gap:0">
+            <b style="font-size:13.5px">莎拉 & 露娜</b>
+            <span class="row" style="--gap:3px;font-size:11px;color:var(--muted)"><i data-icon="location" style="width:12px;height:12px"></i>深圳 · 大沙河公园</span>
+          </div>
+        </div>
+        <button class="icon-btn" style="width:32px;height:32px;background:#f2f2f0"><i data-icon="more" class="is-sm"></i></button>
+      </div>
+
+      <div style="position:relative;aspect-ratio:4/4.4;background:#eee">
+        <img src="https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_luna_playing.jpg" alt="Luna 玩耍" style="width:100%;height:100%;object-fit:cover">
+        <div style="position:absolute;left:12px;right:12px;bottom:12px">
+          <div class="row" style="background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-radius:18px;padding:9px 12px;gap:10px">
+            <span class="icon-btn" style="width:34px;height:34px;background:#d8ee2e;color:#121214"><i data-icon="walk" class="is-sm"></i></span>
+            <div class="grow stack" style="--gap:0">
+              <b style="font-size:11.5px">刚完成 5 公里跑步</b>
+              <span class="t-caption" style="font-size:10px">配速 5'30" · 心率 120</span>
+            </div>
+            <span class="badge" style="background:#e4f4ea;color:#15803d;font-size:10px">+350 pts</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="padding:12px 16px 16px">
+        <div class="row" style="--gap:16px">
+          <button class="row" data-like style="--gap:6px;color:#121214" aria-label="点赞">
+            <i data-icon="heart" class="is-lg"></i>
+            <span style="font-size:11px;font-weight:650" data-like-count="2453">2,453</span>
+          </button>
+          <button class="icon-btn" style="width:auto;height:auto;background:none;color:#121214" aria-label="评论"><i data-icon="comment" class="is-lg"></i></button>
+          <button class="icon-btn" style="width:auto;height:auto;background:none;color:#121214" aria-label="收藏"><i data-icon="bookmark" class="is-lg"></i></button>
+          <button class="icon-btn" style="width:auto;height:auto;background:none;color:#121214;margin-left:auto" aria-label="分享"><i data-icon="share" class="is-lg"></i></button>
+        </div>
+        <p style="font-size:12.5px;line-height:1.6;margin-top:10px;color:#2a2a2c">
+          <b>莎拉 & 露娜</b> 海滩晨跑是最棒的。露娜还有很多精力，下次谁想一起加入？
+        </p>
+        <div class="row" style="--gap:6px;margin-top:8px">
+          <span class="badge" style="background:#f0f0ee;color:#555;font-size:10px"># 晨跑打卡</span>
+          <span class="badge" style="background:#f0f0ee;color:#555;font-size:10px"># 金毛日常</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- 动态 2 -->
+    <article class="panel p-white" style="padding:0;overflow:hidden;border-radius:28px">
+      <div class="spread" style="padding:14px 16px">
+        <div class="row" style="--gap:10px">
+          <div class="avatar img-cover" style="--size:40px;border:1.5px solid #eee;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/owner_mike.jpg')"></div>
+          <div class="stack" style="--gap:0">
+            <b style="font-size:13.5px">迈克 & 洛基</b>
+            <span class="row" style="--gap:3px;font-size:11px;color:var(--muted)"><i data-icon="location" style="width:12px;height:12px"></i>深圳 · 荔香公园</span>
+          </div>
+        </div>
+        <button class="icon-btn" style="width:32px;height:32px;background:#f2f2f0"><i data-icon="more" class="is-sm"></i></button>
+      </div>
+
+      <div style="position:relative;aspect-ratio:1/1;background:#eee">
+        <img src="https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_rocky_sleeping.jpg" alt="洛基午睡" style="width:100%;height:100%;object-fit:cover">
+        <div style="position:absolute;left:12px;right:12px;bottom:12px">
+          <div class="row" style="background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-radius:18px;padding:9px 12px;gap:10px">
+            <span class="icon-btn" style="width:34px;height:34px;background:#a79cf4;color:#121214"><i data-icon="moon" class="is-sm"></i></span>
+            <div class="grow stack" style="--gap:0">
+              <b style="font-size:11.5px">检测到深度睡眠</b>
+              <span class="t-caption" style="font-size:10px">时长 2 小时 15 分 · 无打鼾</span>
+            </div>
+            <span class="badge" style="background:#eee9ff;color:#5a46d8;font-size:10px">休息中</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="padding:12px 16px 16px">
+        <div class="row" style="--gap:16px">
+          <button class="row" data-like style="--gap:6px;color:#121214" aria-label="点赞">
+            <i data-icon="heart" class="is-lg"></i>
+            <span style="font-size:11px;font-weight:650" data-like-count="842">842</span>
+          </button>
+          <button class="icon-btn" style="width:auto;height:auto;background:none;color:#121214" aria-label="评论"><i data-icon="comment" class="is-lg"></i></button>
+          <button class="icon-btn" style="width:auto;height:auto;background:none;color:#121214" aria-label="收藏"><i data-icon="bookmark" class="is-lg"></i></button>
+          <button class="icon-btn" style="width:auto;height:auto;background:none;color:#121214;margin-left:auto" aria-label="分享"><i data-icon="share" class="is-lg"></i></button>
+        </div>
+        <p style="font-size:12.5px;line-height:1.6;margin-top:10px;color:#2a2a2c">
+          <b>迈克 & 洛基</b> 在公园玩了一整天，终于累了。看它睡得多安详。
+        </p>
+      </div>
+    </article>
+
+    <!-- 话题条 -->
+    <div class="row" style="background:#fff;border-radius:22px;padding:12px 16px;gap:12px">
+      <span class="icon-btn" style="width:38px;height:38px;background:#d8ee2e;color:#121214"><i data-icon="flame" class="is-sm"></i></span>
+      <div class="grow stack" style="--gap:0">
+        <b style="font-size:13px">本周热门话题 · 城市遛狗地图</b>
+        <span class="t-caption" style="font-size:11px">1,204 位铲屎官正在参与</span>
+      </div>
+      <i data-icon="arrowRight" class="is-sm" style="color:var(--muted)"></i>
+    </div>
+
+  </main>
+
+  <nav class="tabbar">
+    <a class="tab" href="首页.html"><i data-icon="home"></i><span>今日</span></a>
+    <a class="tab" href="健康.html"><i data-icon="activity"></i><span>健康</span></a>
+    <a class="tab" href="回看.html"><i data-icon="play"></i><span>实况</span></a>
+    <a class="tab is-active" href="社交.html"><i data-icon="people"></i><span>社交</span></a>
+    <a class="tab" href="我的.html"><i data-icon="user"></i><span>我的</span></a>
+  </nav>
+</div>
+<script src="js/bento.js"></script>
+</body>
+</html>

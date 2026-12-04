@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PETA · Color Bento Prototype V2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/bento.css">
+<style>
+  body{background:#e8e8e6;min-height:100vh}
+  .wrap{max-width:1320px;margin:0 auto;padding:44px 28px 80px}
+  .grid-frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(390px,1fr));gap:44px 32px;justify-items:center;margin-top:36px}
+  .item{display:flex;flex-direction:column;gap:14px;width:390px;max-width:100%}
+  .item .cap{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding:0 4px}
+  .item .cap h3{font-size:16px;font-weight:800;letter-spacing:-.02em}
+  .item .cap p{font-size:11.5px;color:var(--muted);margin-top:2px}
+  .item .cap a{font-size:11px;font-weight:700;color:var(--ink);border-bottom:1.5px solid var(--ink);padding-bottom:1px;white-space:nowrap}
+  .frame{position:relative;width:390px;max-width:100%;height:844px;border:10px solid #111114;border-radius:56px;overflow:hidden;background:#000;box-shadow:0 40px 70px -34px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.25)}
+  .frame iframe{width:100%;height:100%;border:0;display:block;background:#e8e8e6}
+  .frame .island{display:none}
+  .spec{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;margin-top:30px}
+  .spec .panel{padding:22px}
+  .swatch{height:52px;border-radius:16px;flex:1;display:flex;align-items:flex-end;padding:8px;font-size:9px;font-weight:700;letter-spacing:.02em}
+  @media (max-width:900px){.spec{grid-template-columns:1fr}}
+  @media (max-width:440px){
+    .wrap{padding:24px 14px 60px}
+    .frame{height:760px;border-width:8px;border-radius:44px}
+    .item{width:100%}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 顶部 -->
+  <header class="panel p-white" style="border-radius:32px;padding:30px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
+    <div style="max-width:640px">
+      <div class="row" style="--gap:10px;margin-bottom:14px">
+        <span style="width:40px;height:40px;border-radius:13px;background:#121214;color:#fff;display:flex;align-items:center;justify-content:center">
+          <i data-icon="paw" class="is-sm"></i>
+        </span>
+        <span class="badge badge-ink">PROTOTYPE V2</span>
+      </div>
+      <h1 style="font-size:40px;font-weight:800;letter-spacing:-.04em;line-height:1.05">PETA · 彩色便当盒</h1>
+      <p style="font-size:14px;color:var(--muted);line-height:1.6;margin-top:12px">
+        宠物智能穿戴 App 原型重构。浅石磨灰画布上，薰衣草紫、姜黄、酸绿与纯白模块紧致拼接，纯黑悬浮胶囊底栏建立节奏感。
+      </p>
+    </div>
+    <div class="row" style="--gap:10px">
+      <a class="btn is-ink" href="启动页.html"><i data-icon="play" class="is-sm"></i>从启动页开始</a>
+      <a class="btn" href="首页.html">进入首页</a>
+    </div>
+  </header>
+
+  <!-- 设计规范 -->
+  <section class="spec">
+    <div class="panel p-white">
+      <span class="t-label">Color Palette</span>
+      <div class="row" style="--gap:8px;margin-top:14px">
+        <div class="swatch" style="background:#a79cf4">#a79cf4</div>
+        <div class="swatch" style="background:#e5b354">#e5b354</div>
+        <div class="swatch" style="background:#d8ee2e">#d8ee2e</div>
+        <div class="swatch" style="background:#f2a6d8">#f2a6d8</div>
+        <div class="swatch" style="background:#121214;color:#fff">#121214</div>
+        <div class="swatch" style="background:#e8e8e6">#e8e8e6</div>
+      </div>
+    </div>
+    <div class="panel p-purple">
+      <span class="t-label" style="color:rgba(18,18,20,.6)">Key Elements</span>
+      <ul class="stack" style="--gap:8px;margin-top:14px;font-size:12px;font-weight:600">
+        <li>零阴影 · 24px 大圆角模块</li>
+        <li>酸绿高亮选中态与徽章</li>
+        <li>纯黑悬浮胶囊底栏</li>
+        <li>Inter 800 大字重标题</li>
+      </ul>
+    </div>
+    <div class="panel p-green">
+      <span class="t-label" style="color:rgba(18,18,20,.6)">Screens</span>
+      <div class="row" style="--gap:0;margin-top:14px;align-items:baseline">
+        <span style="font-size:46px;font-weight:800;letter-spacing:-.04em">5</span>
+        <span style="font-size:12px;font-weight:700;margin-left:8px">个核心页面</span>
+      </div>
+      <p style="font-size:11.5px;font-weight:600;opacity:.7;margin-top:6px;line-height:1.5">今日 · 健康 · 回看 · 社交 · 我的</p>
+    </div>
+  </section>
+
+  <!-- 页面画廊 -->
+  <div class="grid-frames">
+
+    <div class="item">
+      <div class="cap"><div><h3>今日 · 首页</h3><p>实时状态 / 今日活动 / AI 助手</p></div><a href="首页.html" target="_blank">打开</a></div>
+      <div class="frame"><span class="island"></span><iframe src="首页.html" title="首页" loading="lazy"></iframe></div>
+    </div>
+
+    <div class="item">
+      <div class="cap"><div><h3>健康 · 实时监测</h3><p>步数 / 心率 / 睡眠 / 体温</p></div><a href="健康.html" target="_blank">打开</a></div>
+      <div class="frame"><span class="island"></span><iframe src="健康.html" title="健康" loading="lazy"></iframe></div>
+    </div>
+
+    <div class="item">
+      <div class="cap"><div><h3>回看 · 活动回放</h3><p>视频回看 / 时间轴 / 关键时刻</p></div><a href="回看.html" target="_blank">打开</a></div>
+      <div class="frame"><span class="island"></span><iframe src="回看.html" title="回看" loading="lazy"></iframe></div>
+    </div>
+
+    <div class="item">
+      <div class="cap"><div><h3>社交 · 宠物瞬间</h3><p>附近地图 / 故事 / 动态</p></div><a href="社交.html" target="_blank">打开</a></div>
+      <div class="frame"><span class="island"></span><iframe src="社交.html" title="社交" loading="lazy"></iframe></div>
+    </div>
+
+    <div class="item">
+      <div class="cap"><div><h3>我的 · 设备中心</h3><p>智能马甲 / 序列号 / 保修卡</p></div><a href="我的.html" target="_blank">打开</a></div>
+      <div class="frame"><span class="island"></span><iframe src="我的.html" title="我的" loading="lazy"></iframe></div>
+    </div>
+
+  </div>
+
+  <footer style="margin-top:50px;text-align:center;font-size:11px;color:var(--muted);letter-spacing:.04em">
+    PETA HK LIMITED · COLOR BENTO PROTOTYPE V2 · 2026
+  </footer>
+</div>
+
+<script src="js/bento.js"></script>
+<script>
+  // 让 iframe 内的图标在加载后也可注入（iframe 独立执行 bento.js）
+</script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>PETA · 今日</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/bento.css">
+</head>
+<body>
+<div class="screen">
+  <main class="page">
+
+    <!-- 顶部问候 -->
+    <div class="spread" style="padding:0 2px">
+      <div class="row" style="--gap:10px">
+        <div class="avatar img-cover" style="--size:42px;border:2px solid #fff;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/owner_sarah.jpg')"></div>
+        <div class="stack" style="--gap:1px">
+          <span style="font-weight:700;font-size:15.5px;letter-spacing:-.02em">早安，Sandra</span>
+          <span class="t-caption" style="font-size:12px" id="today-line">11 月 25 日 · Luna 的今日</span>
+        </div>
+      </div>
+      <button class="icon-btn" aria-label="搜索"><i data-icon="search"></i></button>
+    </div>
+
+    <!-- 薰衣草紫 Hero -->
+    <div style="position:relative;border-radius:28px;background:linear-gradient(135deg,#b4a7f8 0%,#9e8ef2 100%);min-height:150px;display:flex;align-items:center;padding:18px 16px;overflow:hidden">
+      <div class="grow stack" style="--gap:5px;position:relative;z-index:2;max-width:58%">
+        <h1 style="font-size:24px;font-weight:800;line-height:1.15;letter-spacing:-.02em">户外散步<br>32 分钟</h1>
+        <span style="color:rgba(18,18,20,.72);font-size:11.5px;font-weight:500">08:10 出发 · 已走 1.2 公里</span>
+        <div class="row" style="--gap:0;margin-top:6px">
+          <span class="avatar img-cover" style="--size:24px;border:2px solid #a899f5;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/owner_sarah.jpg')"></span>
+          <span class="avatar img-cover" style="--size:24px;margin-left:-8px;border:2px solid #a899f5;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_luna_playing.jpg')"></span>
+          <span class="avatar" style="--size:24px;margin-left:-8px;border:2px solid #a899f5;background:#121214;color:#fff;font-size:10px;font-weight:700">+6</span>
+        </div>
+      </div>
+      <div style="position:absolute;right:10px;top:50%;transform:translateY(-50%);width:132px;height:124px;z-index:1">
+        <div class="luna-3d" data-luna3d role="img" aria-label="Luna 3D 模型"></div>
+        <span class="badge" style="position:absolute;left:-8px;bottom:10px;background:#d8ee2e;box-shadow:0 6px 14px -6px rgba(0,0,0,.3)">
+          <span class="pulse-dot" style="background:#121214"></span>LIVE
+        </span>
+      </div>
+    </div>
+
+    <!-- 日期条（按当天日期生成，今天高亮） -->
+    <div class="grid-4" id="week-strip" style="grid-template-columns:repeat(6,1fr);gap:6px" aria-label="本周日期"></div>
+
+    <!-- 区块标题 -->
+    <div class="section-head" style="padding:0 2px">
+      <h2>今日活动</h2>
+      <span class="badge badge-ink">已完成 3/5</span>
+    </div>
+
+    <!-- 非对称便当格 -->
+    <div class="grid-2">
+      <div class="p-yellow panel" style="background:linear-gradient(160deg,#f0be63 0%,#e3aa49 100%);display:flex;flex-direction:column;justify-content:space-between;min-height:208px">
+        <div class="stack" style="--gap:7px">
+          <span class="pill">运动</span>
+          <h3 style="font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.2">晨间散步</h3>
+          <span style="color:rgba(18,18,20,.72);font-size:12px;line-height:1.5">08:10 – 08:42<br>1.2 公里 · 1,860 步</span>
+        </div>
+        <div class="row" style="--gap:8px">
+          <div class="avatar img-cover" style="--size:30px;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/owner_sarah.jpg');border:1.5px solid rgba(255,255,255,.6)"></div>
+          <div class="stack" style="--gap:0">
+            <span style="font-size:10px;opacity:.68">同行伙伴</span><b style="font-size:12px">Sandra</b>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack" style="--gap:10px">
+        <div class="p-blue panel" style="background:linear-gradient(155deg,#a8ccf8 0%,#90baf2 100%);display:flex;flex-direction:column;gap:5px;flex:1">
+          <span class="pill">休息</span>
+          <h3 style="font-size:19px;font-weight:800;letter-spacing:-.02em">午睡 1 小时</h3>
+          <span style="color:rgba(18,18,20,.72);font-size:12px;line-height:1.45;max-width:78%">13:20 – 14:20<br>深度睡眠占比 55%</span>
+          <div style="position:absolute;right:-6px;bottom:-6px;width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.32);display:flex;align-items:center;justify-content:center">
+            <i data-icon="moon" style="width:38px;height:38px;color:#121214"></i>
+          </div>
+        </div>
+        <div class="row" style="background:linear-gradient(135deg,#f5b0de 0%,#ec99d1 100%);border-radius:22px;padding:11px 14px;justify-content:space-around">
+          <span class="icon-btn" style="width:34px;height:34px;background:rgba(255,255,255,.48)"><i data-icon="bookmark" class="is-sm"></i></span>
+          <span class="icon-btn" style="width:34px;height:34px;background:rgba(255,255,255,.48)"><i data-icon="heart" class="is-sm"></i></span>
+          <span class="icon-btn" style="width:34px;height:34px;background:rgba(255,255,255,.48)"><i data-icon="share" class="is-sm"></i></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 白色磨砂便当行 -->
+    <div class="row" style="background:#ffffff;border-radius:24px;padding:13px 16px;gap:12px">
+      <span class="icon-btn" style="width:40px;height:40px;background:#ece9fb;color:#5a46d8"><i data-icon="sparkles" class="is-sm"></i></span>
+      <div class="grow stack" style="--gap:1px">
+        <b style="font-size:14px;letter-spacing:-.01em">AI 健康助手 · 今日小结</b>
+        <span class="t-caption" style="font-size:11.5px">整体状态良好，睡眠比昨天少 30 分钟</span>
+      </div>
+      <button class="btn is-sm is-ink">查看</button>
+    </div>
+
+    <div class="row" style="background:#ffffff;border-radius:24px;padding:12px 16px;gap:12px">
+      <span class="icon-btn" style="width:40px;height:40px;background:#e4f4ea;color:#15803d"><i data-icon="shield" class="is-sm"></i></span>
+      <div class="grow stack" style="--gap:1px">
+        <b style="font-size:14px;letter-spacing:-.01em">夜间睡眠守护 · 10 小时</b>
+        <span class="t-caption" style="font-size:11.5px">22:45 · 自动切换暖色勿扰</span>
+      </div>
+      <span class="t-caption" style="font-size:11.5px;font-weight:700">待开启</span>
+    </div>
+
+    <!-- 快捷入口 -->
+    <div class="grid-4" style="margin-top:2px">
+      <a class="quick" href="健康.html"><span class="quick-ic q1"><i data-icon="activity"></i></span><span>健康</span></a>
+      <a class="quick" href="回看.html"><span class="quick-ic q2"><i data-icon="play"></i></span><span>实况</span></a>
+      <a class="quick" href="地图.html"><span class="quick-ic q3"><i data-icon="map"></i></span><span>附近</span></a>
+      <a class="quick" href="我的.html"><span class="quick-ic q4"><i data-icon="badge"></i></span><span>我的</span></a>
+    </div>
+
+  </main>
+
+  <nav class="tabbar">
+    <a class="tab is-active" href="首页.html"><i data-icon="home"></i><span>今日</span></a>
+    <a class="tab" href="健康.html"><i data-icon="activity"></i><span>健康</span></a>
+    <a class="tab" href="回看.html"><i data-icon="play"></i><span>实况</span></a>
+    <a class="tab" href="社交.html"><i data-icon="people"></i><span>社交</span></a>
+    <a class="tab" href="我的.html"><i data-icon="user"></i><span>我的</span></a>
+  </nav>
+</div>
+<script src="js/bento.js"></script>
+<script src="js/dates.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="js/luna3d.js"></script>
+</body>
+</html>

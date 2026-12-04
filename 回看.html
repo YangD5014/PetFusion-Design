@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>PETA · 活动回看</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/bento.css">
+</head>
+<body>
+<div class="screen">
+  <main class="page">
+
+    <!-- 顶栏 -->
+    <div class="topbar">
+      <a class="icon-btn" href="首页.html" aria-label="返回"><i data-icon="left"></i></a>
+      <div class="stack center" style="--gap:1px">
+        <span style="font-size:16px;font-weight:800;letter-spacing:-.02em">活动回看</span>
+        <span class="t-caption" style="font-size:11px">Luna · 今日活动回放</span>
+      </div>
+      <button class="icon-btn" aria-label="日历"><i data-icon="calendar"></i></button>
+    </div>
+
+    <!-- 日期切换 -->
+    <div class="row" style="background:#fff;border-radius:999px;padding:8px 10px;justify-content:space-between">
+      <button class="icon-btn" style="width:34px;height:34px;background:#f0f0ee"><i data-icon="left" class="is-sm"></i></button>
+      <div class="stack center" style="--gap:0">
+        <span style="font-size:13px;font-weight:750">2026-04-15</span>
+        <span class="t-caption" style="font-size:10px">星期三</span>
+      </div>
+      <button class="icon-btn" style="width:34px;height:34px;background:#f0f0ee"><i data-icon="right" class="is-sm"></i></button>
+    </div>
+
+    <!-- 回看大屏 -->
+    <div style="position:relative;border-radius:28px;overflow:hidden;background:#121214;aspect-ratio:4/4.6;min-height:328px">
+      <div data-peta-scene data-quality="screen" data-controls="true" role="img" aria-label="Luna 实况 3D 画面"
+           style="position:absolute;inset:0"></div>
+
+      <div style="position:absolute;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;pointer-events:none">
+        <span class="badge" style="background:#d8ee2e;color:#121214"><span class="pulse-dot" style="background:#121214"></span>正在散步</span>
+        <span class="badge" id="live-clock" style="background:rgba(255,255,255,.18);color:#fff;backdrop-filter:blur(6px)">14:30:25</span>
+      </div>
+
+      <div style="position:absolute;left:14px;right:14px;bottom:14px">
+        <div style="background:rgba(255,255,255,.14);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:12px 14px;color:#fff">
+          <div class="row" style="--gap:7px;margin-bottom:4px">
+            <i data-icon="paw" class="is-sm" style="color:#d8ee2e"></i>
+            <span style="font-size:11px;font-weight:700;color:#d8ee2e">画面描述</span>
+          </div>
+          <p style="font-size:11.5px;line-height:1.5;color:rgba(255,255,255,.9)">Luna 正在公园里悠闲地散步，阳光很好，尾巴一直摇。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 播放控制 -->
+    <div class="row" style="background:#121214;color:#fff;border-radius:24px;padding:10px 10px 10px 16px;gap:12px">
+      <button class="icon-btn" style="background:rgba(255,255,255,.12);color:#fff;width:38px;height:38px" aria-label="后退"><i data-icon="refresh" class="is-sm"></i></button>
+      <div class="grow stack" style="--gap:1px">
+        <b style="font-size:12px" id="ctrl-time">今日 · 14:30:25</b>
+        <span style="font-size:10px;color:rgba(255,255,255,.55)">第 3 段活动 · 散步中</span>
+      </div>
+      <button class="icon-btn" style="background:#d8ee2e;color:#121214;width:42px;height:42px" aria-label="暂停"><i data-icon="pause" class="is-sm"></i></button>
+    </div>
+
+    <!-- 实况下方 · 设备与同步便当格 -->
+    <div class="grid-2">
+      <div class="p-yellow panel" style="background:linear-gradient(160deg,#f0be63 0%,#e3aa49 100%);display:flex;flex-direction:column;justify-content:space-between;min-height:208px">
+        <div class="stack" style="--gap:7px">
+          <span class="pill">设备</span>
+          <h3 style="font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.2">电量 82%</h3>
+          <span style="color:rgba(18,18,20,.72);font-size:12px;line-height:1.5">预计可用 6 小时 20 分<br>智能项圈 · 已连接</span>
+        </div>
+        <div class="row" style="--gap:10px">
+          <span class="icon-btn" style="width:34px;height:34px;background:rgba(255,255,255,.5);flex:none"><i data-icon="battery" class="is-sm"></i></span>
+          <span style="flex:1;height:10px;border-radius:999px;background:rgba(18,18,20,.14);overflow:hidden">
+            <span style="display:block;width:82%;height:100%;border-radius:999px;background:#121214"></span>
+          </span>
+          <b style="font-size:12px">82%</b>
+        </div>
+      </div>
+
+      <div class="stack" style="--gap:10px">
+        <div class="p-blue panel" style="background:linear-gradient(155deg,#a8ccf8 0%,#90baf2 100%);display:flex;flex-direction:column;gap:5px;flex:1">
+          <span class="pill">同步</span>
+          <h3 style="font-size:19px;font-weight:800;letter-spacing:-.02em">数据已同步</h3>
+          <span style="color:rgba(18,18,20,.72);font-size:12px;line-height:1.45;max-width:78%">刚刚 · 12 项健康数据<br>云端备份完成</span>
+          <div style="position:absolute;right:-6px;bottom:-6px;width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.32);display:flex;align-items:center;justify-content:center">
+            <i data-icon="refresh" class="is-spin" style="width:36px;height:36px;color:#121214"></i>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+          <div class="stack center" style="--gap:4px;background:#bfe6d2;border-radius:18px;padding:10px 6px">
+            <i data-icon="phone" style="width:18px;height:18px"></i>
+            <span style="font-size:11px;font-weight:700">通话</span>
+          </div>
+          <div class="stack center" style="--gap:4px;background:#f2a6d8;border-radius:18px;padding:10px 6px">
+            <i data-icon="vibrate" style="width:18px;height:18px"></i>
+            <span style="font-size:11px;font-weight:700">震动</span>
+          </div>
+          <div class="stack center" style="--gap:4px;background:#a79cf4;border-radius:18px;padding:10px 6px">
+            <i data-icon="sun" style="width:18px;height:18px"></i>
+            <span style="font-size:11px;font-weight:700">亮灯</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 活动统计 -->
+    <div class="grid-3">
+      <div class="panel p-green" style="padding:13px">
+        <div class="row" style="--gap:5px;margin-bottom:6px"><i style="width:8px;height:8px;border-radius:50%;background:#121214"></i><span style="font-size:10.5px;font-weight:600">散步</span></div>
+        <b style="font-size:18px;letter-spacing:-.02em">1h 25m</b>
+      </div>
+      <div class="panel p-yellow" style="padding:13px">
+        <div class="row" style="--gap:5px;margin-bottom:6px"><i style="width:8px;height:8px;border-radius:50%;background:#121214"></i><span style="font-size:10.5px;font-weight:600">奔跑</span></div>
+        <b style="font-size:18px;letter-spacing:-.02em">0h 32m</b>
+      </div>
+      <div class="panel p-purple" style="padding:13px">
+        <div class="row" style="--gap:5px;margin-bottom:6px"><i style="width:8px;height:8px;border-radius:50%;background:#121214"></i><span style="font-size:10.5px;font-weight:600">睡眠</span></div>
+        <b style="font-size:18px;letter-spacing:-.02em">8h 20m</b>
+      </div>
+    </div>
+
+    <!-- 时间轴 -->
+    <div class="section-head" style="padding:0 2px">
+      <h2>活动时间轴</h2>
+      <div class="row" style="--gap:4px">
+        <button class="badge badge-ink">1x</button>
+        <button class="badge badge-outline">2x</button>
+        <button class="badge badge-outline">4x</button>
+      </div>
+    </div>
+
+    <div class="panel p-white" style="padding:16px">
+      <div class="spread" style="font-size:10px;font-weight:600;color:var(--muted);margin-bottom:7px">
+        <span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span>
+      </div>
+      <div id="timeline-track" role="slider" tabindex="0" aria-label="活动时间轴" aria-valuemin="0" aria-valuemax="86400" aria-valuenow="52225"
+           style="position:relative;height:52px;border-radius:12px;background:#f2f2f0;overflow:visible;display:flex;gap:3px;padding:6px;touch-action:none;cursor:pointer;user-select:none">
+        <i style="width:23%;height:100%;background:#a79cf4;border-radius:7px"></i>
+        <i style="width:8%;height:100%;background:#a8ccf8;border-radius:7px"></i>
+        <i style="width:7%;height:100%;background:#d8ee2e;border-radius:7px"></i>
+        <i style="width:3%;height:100%;background:#e5b354;border-radius:7px"></i>
+        <i style="width:5%;height:100%;background:#f2a6d8;border-radius:7px"></i>
+        <i style="width:9%;height:100%;background:#a8ccf8;border-radius:7px"></i>
+        <i style="width:7%;height:100%;background:#a79cf4;border-radius:7px"></i>
+        <i style="width:6%;height:100%;background:#d8ee2e;border-radius:7px"></i>
+        <i style="flex:1;height:100%;background:#e3e3df;border-radius:7px"></i>
+        <span id="timeline-playhead" style="position:absolute;left:61%;top:-6px;bottom:-6px;width:3px;background:#121214;border-radius:3px;z-index:3;cursor:grab">
+          <span style="position:absolute;top:-5px;left:50%;transform:translateX(-50%);width:12px;height:12px;border-radius:50%;background:#121214;border:2px solid #fff"></span>
+        </span>
+      </div>
+      <div class="spread" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--line)">
+        <div class="stack" style="--gap:0"><span class="t-caption" style="font-size:10px">当前时间</span><b id="timeline-now" style="font-size:15px;color:#5a46d8">14:30:25</b></div>
+        <div class="stack" style="--gap:0;align-items:flex-end"><span class="t-caption" style="font-size:10px">持续时间</span><b style="font-size:15px">32 分钟</b></div>
+      </div>
+    </div>
+
+    <!-- 图例 -->
+    <div class="row wrap" style="--gap:12px 14px;padding:0 4px">
+      <span class="row" style="--gap:5px;font-size:10.5px;font-weight:600;color:var(--muted)"><i style="width:8px;height:8px;border-radius:50%;background:#d8ee2e"></i>散步</span>
+      <span class="row" style="--gap:5px;font-size:10.5px;font-weight:600;color:var(--muted)"><i style="width:8px;height:8px;border-radius:50%;background:#e5b354"></i>奔跑</span>
+      <span class="row" style="--gap:5px;font-size:10.5px;font-weight:600;color:var(--muted)"><i style="width:8px;height:8px;border-radius:50%;background:#a79cf4"></i>睡眠</span>
+      <span class="row" style="--gap:5px;font-size:10.5px;font-weight:600;color:var(--muted)"><i style="width:8px;height:8px;border-radius:50%;background:#a8ccf8"></i>休息</span>
+      <span class="row" style="--gap:5px;font-size:10.5px;font-weight:600;color:var(--muted)"><i style="width:8px;height:8px;border-radius:50%;background:#f2a6d8"></i>玩耍</span>
+    </div>
+
+    <!-- 关键时间点 -->
+    <div class="section-head" style="padding:0 2px"><h2>关键时间点</h2><span class="more">共 4 段</span></div>
+    <div class="grid-2">
+      <div class="panel p-white" style="padding:0;overflow:hidden">
+        <div style="height:96px;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_luna_playing.jpg');background-size:cover;background-position:center"></div>
+        <div style="padding:10px 12px">
+          <span class="badge" style="background:#d8ee2e;font-size:10px">08:10 散步</span>
+          <p style="font-size:11px;font-weight:600;margin-top:5px">出门兴奋地绕圈</p>
+        </div>
+      </div>
+      <div class="panel p-white" style="padding:0;overflow:hidden">
+        <div style="height:96px;background-image:url('https://cdn.jsdelivr.net/gh/YangD5014/PetFusion-Design@main/assets/images/pet_rocky_sleeping.jpg');background-size:cover;background-position:center"></div>
+        <div style="padding:10px 12px">
+          <span class="badge" style="background:#a79cf4;font-size:10px">13:20 午睡</span>
+          <p style="font-size:11px;font-weight:600;margin-top:5px">进入深度睡眠</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <nav class="tabbar">
+    <a class="tab" href="首页.html"><i data-icon="home"></i><span>今日</span></a>
+    <a class="tab" href="健康.html"><i data-icon="activity"></i><span>健康</span></a>
+    <a class="tab is-active" href="回看.html"><i data-icon="play"></i><span>实况</span></a>
+    <a class="tab" href="社交.html"><i data-icon="people"></i><span>社交</span></a>
+    <a class="tab" href="我的.html"><i data-icon="user"></i><span>我的</span></a>
+  </nav>
+</div>
+<script src="js/bento.js"></script>
+<script>
+/* 活动时间轴：拖动 / 点按 / 键盘微调播放头 */
+(function () {
+  const track = document.getElementById('timeline-track');
+  const head = document.getElementById('timeline-playhead');
+  const now = document.getElementById('timeline-now');
+  const clock = document.getElementById('live-clock');
+  const ctrl = document.getElementById('ctrl-time');
+  if (!track || !head) return;
+
+  const DAY = 86400;
+  let value = 14 * 3600 + 30 * 60 + 25; // 默认 14:30:25
+
+  const pad2 = (n) => String(n).padStart(2, '0');
+  function fmt(sec) {
+    const s = Math.round(sec);
+    return pad2(Math.floor(s / 3600) % 24) + ':' + pad2(Math.floor(s / 60) % 60) + ':' + pad2(s % 60);
+  }
+  function apply(sec) {
+    value = Math.max(0, Math.min(DAY, sec));
+    head.style.left = (value / DAY * 100) + '%';
+    const t = fmt(value);
+    if (now) now.textContent = t;
+    if (clock) clock.textContent = t;
+    if (ctrl) ctrl.textContent = '今日 · ' + t;
+    track.setAttribute('aria-valuenow', String(Math.round(value)));
+    track.setAttribute('aria-valuetext', t);
+  }
+  function fromClientX(clientX) {
+    const r = track.getBoundingClientRect();
+    return Math.max(0, Math.min(1, (clientX - r.left) / Math.max(r.width, 1))) * DAY;
+  }
+
+  let dragging = false;
+  track.addEventListener('pointerdown', (e) => {
+    dragging = true;
+    try { track.setPointerCapture?.(e.pointerId); } catch (_) {}
+    track.style.cursor = 'grabbing';
+    apply(fromClientX(e.clientX));
+    e.preventDefault();
+  });
+  track.addEventListener('pointermove', (e) => {
+    if (!dragging) return;
+    apply(fromClientX(e.clientX));
+    e.preventDefault();
+  });
+  const stop = (e) => {
+    if (!dragging) return;
+    dragging = false;
+    track.style.cursor = 'pointer';
+    try { track.releasePointerCapture?.(e.pointerId); } catch (_) {}
+  };
+  track.addEventListener('pointerup', stop);
+  track.addEventListener('pointercancel', stop);
+
+  track.addEventListener('keydown', (e) => {
+    const step = e.shiftKey ? 600 : 60;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') { apply(value - step); e.preventDefault(); }
+    else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') { apply(value + step); e.preventDefault(); }
+    else if (e.key === 'Home') { apply(0); e.preventDefault(); }
+    else if (e.key === 'End') { apply(DAY); e.preventDefault(); }
+  });
+
+  apply(value);
+})();
+</script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="js/petaScene.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>PETA · 健康</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/bento.css">
+</head>
+<body>
+<div class="screen">
+  <main class="page">
+
+    <!-- 顶栏 -->
+    <div class="topbar">
+      <button class="icon-btn" style="background:#fff"><i data-icon="menu"></i></button>
+      <div class="stack center" style="--gap:1px">
+        <div class="row" style="--gap:6px">
+          <span style="font-size:16px;font-weight:800;letter-spacing:-.02em">Luna</span>
+          <span class="pulse-dot"></span>
+        </div>
+        <span class="t-caption" style="font-size:11px">金毛寻回犬 · 3 岁</span>
+      </div>
+      <div class="row" style="--gap:5px;background:#fff;padding:6px 11px;border-radius:999px">
+        <span style="font-size:12px;font-weight:700">85%</span>
+        <i data-icon="battery" class="is-sm" style="color:#15803d"></i>
+      </div>
+    </div>
+
+    <!-- 实时状态 Hero -->
+    <div class="panel p-purple" style="border-radius:28px;min-height:156px;display:flex;align-items:center;padding:18px 16px;background:linear-gradient(135deg,#b4a7f8 0%,#9e8ef2 100%)">
+      <div class="stack" style="--gap:6px;position:relative;z-index:2;max-width:60%">
+        <span class="pill" style="background:rgba(255,255,255,.4)"><span class="pulse-dot" style="background:#121214"></span>正在散步</span>
+        <h1 style="font-size:23px;font-weight:800;line-height:1.12;letter-spacing:-.02em;margin-top:2px">实时健康<br>一目了然</h1>
+        <span style="color:rgba(18,18,20,.7);font-size:11.5px;font-weight:500">心率 110 · 体温 38.2°C</span>
+      </div>
+      <div style="position:absolute;right:12px;top:50%;transform:translateY(-50%);width:118px;height:118px;z-index:1">
+        <div class="luna-3d" data-luna3d role="img" aria-label="Luna 3D 模型"></div>
+      </div>
+    </div>
+
+    <!-- 时间范围 -->
+    <div class="segmented">
+      <button class="is-active">今日</button>
+      <button>本周</button>
+      <button>本月</button>
+    </div>
+
+    <!-- 指标便当格 -->
+    <div class="grid-2">
+      <div class="panel p-green" style="display:flex;flex-direction:column;justify-content:space-between;min-height:148px">
+        <div class="spread">
+          <span class="pill" style="background:rgba(255,255,255,.5)"><i data-icon="footprint" class="is-sm"></i>步数</span>
+          <span class="t-caption" style="font-size:10px">目标 6000</span>
+        </div>
+        <div>
+          <div style="font-size:34px;font-weight:800;letter-spacing:-.04em;line-height:1">4,520</div>
+          <div class="progress" style="margin-top:9px;background:rgba(18,18,20,.16)"><i style="width:75%"></i></div>
+        </div>
+      </div>
+
+      <div class="panel p-white" style="display:flex;flex-direction:column;justify-content:space-between;min-height:148px">
+        <div class="spread">
+          <span class="pill pill-soft"><i data-icon="heart" class="is-sm" style="color:#e5484d"></i>心率</span>
+          <span class="badge" style="background:#e4f4ea;color:#15803d">正常</span>
+        </div>
+        <div>
+          <div class="row" style="--gap:4px;align-items:baseline">
+            <span style="font-size:34px;font-weight:800;letter-spacing:-.04em;line-height:1">110</span>
+            <span style="font-size:11px;font-weight:600;color:var(--muted)">次/分</span>
+          </div>
+          <div class="row" style="--gap:3px;align-items:flex-end;height:26px;margin-top:8px">
+            <i style="flex:1;height:38%;background:#f3b6b8;border-radius:3px"></i>
+            <i style="flex:1;height:58%;background:#f3b6b8;border-radius:3px"></i>
+            <i style="flex:1;height:48%;background:#ef9fa2;border-radius:3px"></i>
+            <i style="flex:1;height:78%;background:#ef9fa2;border-radius:3px"></i>
+            <i style="flex:1;height:66%;background:#e5484d;border-radius:3px"></i>
+            <i style="flex:1;height:60%;background:#e5484d;border-radius:3px"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 睡眠 -->
+    <div class="panel p-purple" style="padding:16px">
+      <div class="spread" style="margin-bottom:12px">
+        <div class="row" style="--gap:9px">
+          <span class="icon-btn" style="width:34px;height:34px;background:rgba(255,255,255,.45)"><i data-icon="moon" class="is-sm"></i></span>
+          <div class="stack" style="--gap:0">
+            <b style="font-size:14px">睡眠时长</b>
+            <span class="t-caption" style="font-size:10.5px">昨晚 · 23:10 – 07:30</span>
+          </div>
+        </div>
+        <span style="font-size:19px;font-weight:800;letter-spacing:-.02em">8 时 20 分</span>
+      </div>
+      <div class="row" style="--gap:3px;height:16px;border-radius:999px;overflow:hidden;margin-bottom:10px">
+        <i style="width:20%;height:100%;background:#5b4fd6;border-radius:999px 0 0 999px"></i>
+        <i style="width:55%;height:100%;background:#7f74e8"></i>
+        <i style="width:25%;height:100%;background:#c3bcf7;border-radius:0 999px 999px 0"></i>
+      </div>
+      <div class="row" style="--gap:14px;flex-wrap:wrap">
+        <span class="row" style="--gap:5px;font-size:10.5px;font-weight:600"><i style="width:8px;height:8px;border-radius:50%;background:#5b4fd6"></i>深度 20%</span>
+        <span class="row" style="--gap:5px;font-size:10.5px;font-weight:600"><i style="width:8px;height:8px;border-radius:50%;background:#7f74e8"></i>浅度 55%</span>
+        <span class="row" style="--gap:5px;font-size:10.5px;font-weight:600"><i style="width:8px;height:8px;border-radius:50%;background:#c3bcf7"></i>快速眼动 25%</span>
+      </div>
+    </div>
+
+    <!-- 小指标 -->
+    <div class="grid-2">
+      <div class="panel p-yellow" style="display:flex;align-items:center;gap:11px;padding:15px">
+        <span class="icon-btn" style="width:38px;height:38px;background:rgba(255,255,255,.45);color:#121214"><i data-icon="flame" class="is-sm"></i></span>
+        <div class="stack" style="--gap:0">
+          <span style="font-size:11px;font-weight:600;opacity:.7">卡路里</span>
+          <b style="font-size:18px;letter-spacing:-.02em">320 <span style="font-size:10px;font-weight:600;opacity:.7">kcal</span></b>
+        </div>
+      </div>
+      <div class="panel p-mint" style="display:flex;align-items:center;gap:11px;padding:15px">
+        <span class="icon-btn" style="width:38px;height:38px;background:rgba(255,255,255,.5);color:#121214"><i data-icon="thermometer" class="is-sm"></i></span>
+        <div class="stack" style="--gap:0">
+          <span style="font-size:11px;font-weight:600;opacity:.7">体温</span>
+          <b style="font-size:18px;letter-spacing:-.02em">38.2 <span style="font-size:10px;font-weight:600;opacity:.7">°C</span></b>
+        </div>
+      </div>
+    </div>
+
+    <!-- AI 健康助手 -->
+    <div class="panel p-ink" style="padding:18px">
+      <div class="spread" style="align-items:flex-start;margin-bottom:14px">
+        <div class="row" style="--gap:10px">
+          <span class="icon-btn" style="width:40px;height:40px;background:#d8ee2e;color:#121214"><i data-icon="sparkles" class="is-sm"></i></span>
+          <div class="stack" style="--gap:1px">
+            <b style="font-size:15px">PETA AI 健康助手</b>
+            <span class="t-caption" style="font-size:11px">基于今日体征生成建议</span>
+          </div>
+        </div>
+        <span class="badge" style="background:rgba(255,255,255,.14);color:#fff">AI</span>
+      </div>
+      <p style="font-size:12.5px;line-height:1.6;color:rgba(255,255,255,.86);margin-bottom:14px">
+        Luna 今天状态不错，心率与步数都在正常范围。睡眠比昨天少 30 分钟，建议今晚提前 20 分钟休息。
+      </p>
+      <div class="row" style="--gap:8px">
+        <button class="btn is-sm is-green grow">立即咨询</button>
+        <button class="btn is-sm grow" style="background:rgba(255,255,255,.12);color:#fff">健康报告</button>
+      </div>
+    </div>
+
+    <!-- 位置 -->
+    <a class="row" href="地图.html" style="background:#fff;border-radius:24px;padding:12px 16px;gap:12px">
+      <span class="icon-btn" style="width:40px;height:40px;background:#e9eefb;color:#2b4fd8"><i data-icon="location" class="is-sm"></i></span>
+      <div class="grow stack" style="--gap:1px">
+        <b style="font-size:14px;letter-spacing:-.01em">南山区 · 大沙河公园</b>
+        <span class="t-caption" style="font-size:11.5px">2 分钟前更新 · 距离 320 米</span>
+      </div>
+      <i data-icon="right" class="is-sm" style="color:var(--muted)"></i>
+    </a>
+
+  </main>
+
+  <nav class="tabbar">
+    <a class="tab" href="首页.html"><i data-icon="home"></i><span>今日</span></a>
+    <a class="tab is-active" href="健康.html"><i data-icon="activity"></i><span>健康</span></a>
+    <a class="tab" href="回看.html"><i data-icon="play"></i><span>实况</span></a>
+    <a class="tab" href="社交.html"><i data-icon="people"></i><span>社交</span></a>
+    <a class="tab" href="我的.html"><i data-icon="user"></i><span>我的</span></a>
+  </nav>
+</div>
+<script src="js/bento.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="js/luna3d.js"></script>
+</body>
+</html>

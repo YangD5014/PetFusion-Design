@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>PETA · 我的</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/bento.css">
+</head>
+<body>
+<div class="screen">
+  <main class="page">
+
+    <!-- 顶栏 -->
+    <div class="topbar">
+      <a class="icon-btn" href="首页.html" aria-label="返回"><i data-icon="left"></i></a>
+      <div class="stack center" style="--gap:0">
+        <span style="font-size:16px;font-weight:800;letter-spacing:-.02em">我的</span>
+        <span class="t-caption" style="font-size:10.5px">PETA Smart Vest · 2048 001</span>
+      </div>
+      <button class="icon-btn" aria-label="分享"><i data-icon="share"></i></button>
+    </div>
+
+    <!-- 设备主视觉 · 3D 展示 -->
+    <div style="position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/4.5;min-height:370px;background:radial-gradient(circle at 50% 36%,#ffffff 0%,rgba(255,255,255,0) 58%),linear-gradient(160deg,#f2eeff 0%,#ded6fc 55%,#cfc5fa 100%)">
+      <div data-vest3d role="img" aria-label="PETA 智能服装 3D 展示" style="position:absolute;inset:0"></div>
+
+      <div style="position:absolute;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;pointer-events:none">
+        <span class="badge" style="background:#d8ee2e">PETA Smart Vest</span>
+        <span class="badge" style="background:rgba(255,255,255,.55);color:#121214;backdrop-filter:blur(6px)"><span class="pulse-dot" style="background:#121214"></span>已连接</span>
+      </div>
+
+      <div style="position:absolute;left:18px;right:18px;bottom:16px;display:flex;justify-content:space-between;align-items:flex-end;pointer-events:none">
+        <div class="stack" style="--gap:2px">
+          <h1 style="font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1.05">智能马甲</h1>
+          <span style="font-size:12px;font-weight:600;color:rgba(18,18,20,.6)">Calico · 石墨灰</span>
+        </div>
+        <span class="badge" style="background:rgba(255,255,255,.55);color:#121214;backdrop-filter:blur(6px)"><i data-icon="layers" style="width:12px;height:12px"></i>拖动旋转</span>
+      </div>
+    </div>
+
+    <!-- 设备信息 -->
+    <div class="section-head" style="padding:0 2px">
+      <h2>设备信息</h2>
+      <span class="badge badge-ink">已激活</span>
+    </div>
+    <div class="panel p-white" style="padding:6px 16px">
+      <div class="spread" style="padding:12px 0;border-bottom:1px solid var(--line)">
+        <div class="row" style="--gap:10px">
+          <span class="icon-btn" style="width:36px;height:36px;background:#ece9fb;color:#5a46d8"><i data-icon="qr" class="is-sm"></i></span>
+          <div class="stack" style="--gap:0">
+            <span class="t-caption" style="font-size:11px">设备序列号</span>
+            <b style="font-size:13px;letter-spacing:-.01em">PETA-VEST-2048-001</b>
+          </div>
+        </div>
+        <button class="badge badge-outline" style="border:0;background:#f0f0ee;color:#121214">复制</button>
+      </div>
+      <div class="spread" style="padding:12px 0">
+        <div class="row" style="--gap:10px">
+          <span class="icon-btn" style="width:36px;height:36px;background:#e4f4ea;color:#15803d"><i data-icon="shield" class="is-sm"></i></span>
+          <div class="stack" style="--gap:0">
+            <span class="t-caption" style="font-size:11px">设备保修卡</span>
+            <b style="font-size:13px;letter-spacing:-.01em">保修至 2027.03.15 · 剩余 465 天</b>
+          </div>
+        </div>
+        <span class="badge">保修中</span>
+      </div>
+    </div>
+
+    <!-- 数字孪生体 -->
+    <div class="section-head" style="padding:0 2px">
+      <h2>数字孪生体</h2>
+      <span class="badge badge-ink"><span class="pulse-dot" style="background:#d8ee2e"></span>同步中</span>
+    </div>
+    <div class="panel p-purple" style="padding:16px">
+      <div class="spread" style="align-items:flex-start">
+        <div class="stack" style="--gap:2px">
+          <span style="font-size:11px;font-weight:600;color:rgba(18,18,20,.65)">云空间数据采集完成度</span>
+          <div class="row" style="--gap:2px;align-items:baseline">
+            <b style="font-size:42px;font-weight:800;letter-spacing:-.04em;line-height:1">78</b>
+            <span style="font-size:18px;font-weight:800">%</span>
+          </div>
+          <span style="font-size:10.5px;font-weight:500;color:rgba(18,18,20,.62)">采集越多，孪生体越贴近真实习性</span>
+        </div>
+        <span class="icon-btn" style="width:44px;height:44px;background:rgba(255,255,255,.45);color:#121214"><i data-icon="cloud"></i></span>
+      </div>
+
+      <div class="progress" style="margin-top:14px;background:rgba(18,18,20,.14)"><i style="width:78%"></i></div>
+
+      <div class="grid-4" style="margin-top:14px;gap:6px">
+        <div class="stack center" style="--gap:3px;background:rgba(255,255,255,.46);border-radius:14px;padding:9px 4px">
+          <i data-icon="camera" class="is-sm"></i>
+          <b style="font-size:13px;letter-spacing:-.01em">1,240</b>
+          <span style="font-size:9px;font-weight:600;opacity:.66">照片</span>
+        </div>
+        <div class="stack center" style="--gap:3px;background:rgba(255,255,255,.46);border-radius:14px;padding:9px 4px">
+          <i data-icon="video" class="is-sm"></i>
+          <b style="font-size:13px;letter-spacing:-.01em">86</b>
+          <span style="font-size:9px;font-weight:600;opacity:.66">视频</span>
+        </div>
+        <div class="stack center" style="--gap:3px;background:rgba(255,255,255,.46);border-radius:14px;padding:9px 4px">
+          <i data-icon="activity" class="is-sm"></i>
+          <b style="font-size:13px;letter-spacing:-.01em">32</b>
+          <span style="font-size:9px;font-weight:600;opacity:.66">动作</span>
+        </div>
+        <div class="stack center" style="--gap:3px;background:rgba(255,255,255,.46);border-radius:14px;padding:9px 4px">
+          <i data-icon="volume" class="is-sm"></i>
+          <b style="font-size:13px;letter-spacing:-.01em">18</b>
+          <span style="font-size:9px;font-weight:600;opacity:.66">语音</span>
+        </div>
+      </div>
+
+      <div class="spread" style="margin-top:12px;padding-top:11px;border-top:1px solid rgba(18,18,20,.12)">
+        <span style="font-size:10.5px;font-weight:600;color:rgba(18,18,20,.62)">云端已同步 1.6 GB</span>
+        <button class="badge" style="background:#121214;color:#fff">继续采集</button>
+      </div>
+    </div>
+
+    <!-- 成就 -->
+    <div class="section-head" style="padding:0 2px">
+      <h2>成就</h2>
+      <span class="more">查看全部</span>
+    </div>
+    <div class="hscroll" style="padding-top:2px">
+      <div class="stack center" style="--gap:7px;flex:none;width:74px">
+        <div style="width:62px;height:62px;border-radius:50%;background:linear-gradient(135deg,#f7e2a8,#e5b354);display:flex;align-items:center;justify-content:center;color:#7a5310">
+          <i data-icon="star" style="width:26px;height:26px"></i>
+        </div>
+        <span style="font-size:10px;font-weight:600;text-align:center">明星狗狗</span>
+      </div>
+      <div class="stack center" style="--gap:7px;flex:none;width:74px">
+        <div style="width:62px;height:62px;border-radius:50%;background:linear-gradient(135deg,#cfe6f3,#a8ccf8);display:flex;align-items:center;justify-content:center;color:#245b8a">
+          <i data-icon="map" style="width:26px;height:26px"></i>
+        </div>
+        <span style="font-size:10px;font-weight:600;text-align:center">探险家</span>
+      </div>
+      <div class="stack center" style="--gap:7px;flex:none;width:74px">
+        <div style="width:62px;height:62px;border-radius:50%;background:linear-gradient(135deg,#f5c6e6,#f2a6d8);display:flex;align-items:center;justify-content:center;color:#a33577">
+          <i data-icon="heart" style="width:26px;height:26px"></i>
+        </div>
+        <span style="font-size:10px;font-weight:600;text-align:center">受欢迎</span>
+      </div>
+      <div class="stack center" style="--gap:7px;flex:none;width:74px">
+        <div style="width:62px;height:62px;border-radius:50%;background:#f0f0ee;border:1.5px dashed #cfcfcb;display:flex;align-items:center;justify-content:center;color:#a0a09c">
+          <i data-icon="settings" style="width:24px;height:24px"></i>
+        </div>
+        <span style="font-size:10px;font-weight:600;text-align:center;color:#a0a09c">已锁定</span>
+      </div>
+    </div>
+
+    <!-- 资料 -->
+    <div class="panel p-white" style="padding:6px 16px">
+      <div class="spread" style="padding:11px 0;border-bottom:1px solid var(--line)">
+        <span class="t-caption" style="font-size:12px">疫苗记录</span>
+        <b style="font-size:12.5px">已完成 · 2026.03</b>
+      </div>
+      <div class="spread" style="padding:11px 0;border-bottom:1px solid var(--line)">
+        <span class="t-caption" style="font-size:12px">体重趋势</span>
+        <b style="font-size:12.5px">22.0 kg <span style="color:#15803d">↓ 0.3</span></b>
+      </div>
+      <div class="spread" style="padding:11px 0">
+        <span class="t-caption" style="font-size:12px">性格标签</span>
+        <b style="font-size:12.5px">亲人 · 好奇 · 贪玩</b>
+      </div>
+    </div>
+
+    <!-- 交换名片 -->
+    <button class="btn is-ink is-block" style="height:52px;border-radius:999px">
+      <i data-icon="qr"></i>交换名片
+    </button>
+    <p style="text-align:center;font-size:11px;color:var(--muted)">通过 NFC 或二维码分享</p>
+
+  </main>
+
+  <nav class="tabbar">
+    <a class="tab" href="首页.html"><i data-icon="home"></i><span>今日</span></a>
+    <a class="tab" href="健康.html"><i data-icon="activity"></i><span>健康</span></a>
+    <a class="tab" href="回看.html"><i data-icon="play"></i><span>实况</span></a>
+    <a class="tab" href="社交.html"><i data-icon="people"></i><span>社交</span></a>
+    <a class="tab is-active" href="我的.html"><i data-icon="user"></i><span>我的</span></a>
+  </nav>
+</div>
+<script src="js/bento.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="js/vest3d.js"></script>
+</body>
+</html>

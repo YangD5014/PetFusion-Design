@@ -1,0 +1,356 @@
+/* ============================================================
+   PETA · Color Bento Design System
+   彩色便当盒 —— 浅石磨灰画布 + 高饱和模块 + 纯黑悬浮胶囊底栏
+   ============================================================ */
+
+:root{
+  --bg:#e8e8e6;--surface:#ffffff;--surface-2:#dcdcd8;--ink:#121214;--muted:#686866;
+  --line:rgba(18,18,20,.1);--line-style:solid;
+
+  --accent:#121214;--accent-ink:#ffffff;--accent-text:#121214;
+
+  --tab-active:#121214;--tabbar-bg:#121214;
+
+  --font:'Inter','Alibaba PuHuiTi 3.0',-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;
+
+  --display-weight:750;--display-size:32px;--title-size:24px;
+  --display-tracking:-.035em;--display-case:none;
+  --heading-weight:700;--heading-size:17px;--heading-tracking:-.02em;
+  --label-weight:600;--label-tracking:.03em;--label-case:uppercase;
+  --strong-weight:650;--price-weight:750;
+
+  --radius:24px;--card-border:0;--shadow:none;--shadow-sm:none;--shadow-lg:none;
+  --card-pad:15px;--pad:14px;--section-gap:16px;
+
+  /* 便当盒模块色 */
+  --ph-1:#a79cf4;  /* 薰衣草紫 */
+  --ph-2:#e5b354;  /* 姜黄 */
+  --ph-3:#d8ee2e;  /* 酸绿 */
+  --ph-4:#97ad7b;
+  --ph-pink:#f2a6d8;
+  --ph-blue:#a8ccf8;
+  --ph-mint:#bfe6d2;
+
+  --img-radius:20px;--thumb-radius:16px;--opt-radius:20px;
+  --opt-active-bg:#d8ee2e;--quick-radius:20px;
+
+  --btn-h:48px;--btn-radius:999px;--btn-line:transparent;--btn-bg:#ffffff;
+  --btn-size:14px;--btn-weight:650;--btn-tracking:-.01em;
+
+  --chip-radius:999px;--chip-line:transparent;--chip-bg:#ffffff;
+  --chip-active-bg:#121214;--chip-active-ink:#ffffff;
+  --seg-radius:999px;--input-radius:20px;--input-line:transparent;--input-bg:#ffffff;
+
+  --badge-bg:#d8ee2e;--badge-ink:#121214;
+  --tag-radius:999px;--tag-border:0;--tag-bg:#d8ee2e;--tag-ink:#121214;
+
+  --sheet-radius:28px;--fab-radius:50%;--check-radius:50%;
+  --icon-stroke:1.9;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{height:100%}
+body{
+  font-family:var(--font);
+  background:var(--bg);
+  color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  line-height:1.35;
+}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+img{display:block;max-width:100%}
+ul{list-style:none}
+::-webkit-scrollbar{display:none}
+
+/* ---------- 屏幕容器 ---------- */
+.screen{
+  position:relative;
+  width:100%;
+  max-width:430px;
+  min-height:100vh;
+  margin:0 auto;
+  background:var(--bg);
+  overflow-x:hidden;
+  padding-bottom:106px;
+}
+.screen.no-tab{padding-bottom:26px}
+.screen:has(.cart-bar){padding-bottom:170px}
+
+.page{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  padding:20px 14px 16px;
+}
+
+/* ---------- 排版工具 ---------- */
+.t-display{font-size:var(--display-size);font-weight:var(--display-weight);letter-spacing:var(--display-tracking);line-height:1.05}
+.t-title{font-size:var(--title-size);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.t-heading{font-size:var(--heading-size);font-weight:var(--heading-weight);letter-spacing:var(--heading-tracking)}
+.t-caption{color:var(--muted);font-size:12px;font-weight:500}
+.t-muted{color:var(--muted)}
+.t-label{font-size:11px;font-weight:600;letter-spacing:var(--label-tracking);text-transform:uppercase;color:var(--muted)}
+.t-mono{font-variant-numeric:tabular-nums}
+
+/* ---------- 布局工具 ---------- */
+.spread{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.row{display:flex;align-items:center;gap:var(--gap,8px);min-width:0}
+.stack{display:flex;flex-direction:column;gap:var(--gap,6px);min-width:0}
+.grow{flex:1;min-width:0}
+.wrap{flex-wrap:wrap}
+.center{align-items:center;justify-content:center}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+
+/* ---------- 头像 ---------- */
+.avatar{
+  width:var(--size,32px);height:var(--size,32px);border-radius:50%;
+  background-size:cover;background-position:center;flex:none;
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#fff;font-weight:700;font-size:11px;background-color:#cfcfcb;
+}
+
+/* ---------- 图标按钮 ---------- */
+.icon-btn{
+  width:40px;height:40px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:#fff;color:var(--ink);flex:none;
+  transition:transform .15s ease, background .15s ease;
+}
+.icon-btn:active{transform:scale(.94)}
+.icon-btn.is-ink{background:var(--ink);color:#fff}
+
+/* ---------- 图标 ---------- */
+i[data-icon]{display:inline-flex;width:20px;height:20px;flex:none;vertical-align:middle}
+i[data-icon].is-sm{width:17px;height:17px}
+i[data-icon].is-lg{width:26px;height:26px}
+i[data-icon] svg{width:100%;height:100%;stroke:currentColor;fill:none;stroke-width:var(--icon-stroke);stroke-linecap:round;stroke-linejoin:round}
+i[data-icon].is-fill svg{fill:currentColor;stroke:currentColor;stroke-width:1}
+i[data-icon].is-fill svg *[data-no-fill]{fill:none}
+
+/* ---------- 便当盒模块 ---------- */
+.panel{
+  border-radius:var(--radius);
+  background:#fff;
+  padding:var(--card-pad);
+  overflow:hidden;
+  position:relative;
+}
+.p-purple{background:var(--ph-1);color:var(--ink)}
+.p-yellow{background:var(--ph-2);color:var(--ink)}
+.p-green{background:var(--ph-3);color:var(--ink)}
+.p-pink{background:var(--ph-pink);color:var(--ink)}
+.p-blue{background:var(--ph-blue);color:var(--ink)}
+.p-mint{background:var(--ph-mint);color:var(--ink)}
+.p-white{background:#fff;color:var(--ink)}
+.p-ink{background:var(--ink);color:#fff}
+.p-purple .t-caption,.p-purple .t-muted{color:rgba(18,18,20,.62)}
+.p-yellow .t-caption,.p-yellow .t-muted{color:rgba(18,18,20,.66)}
+.p-green .t-caption,.p-green .t-muted{color:rgba(18,18,20,.62)}
+.p-pink .t-caption,.p-pink .t-muted{color:rgba(18,18,20,.62)}
+.p-blue .t-caption,.p-blue .t-muted{color:rgba(18,18,20,.6)}
+.p-ink .t-caption,.p-ink .t-muted{color:rgba(255,255,255,.6)}
+
+/* 模块内小标签 */
+.pill{
+  display:inline-flex;align-items:center;gap:5px;
+  padding:4px 10px;border-radius:999px;
+  background:rgba(255,255,255,.42);
+  font-size:11px;font-weight:700;color:var(--ink);align-self:flex-start;
+}
+.pill-ink{background:var(--ink);color:#fff}
+.pill-green{background:var(--ph-3);color:var(--ink)}
+.pill-soft{background:#f0f0ee;color:var(--ink)}
+
+.badge{
+  display:inline-flex;align-items:center;gap:4px;
+  padding:4px 10px;border-radius:999px;
+  background:var(--badge-bg);color:var(--badge-ink);
+  font-size:11px;font-weight:700;white-space:nowrap;
+}
+.badge-ink{background:var(--ink);color:#fff}
+.badge-outline{background:transparent;border:1px solid var(--line);color:var(--muted)}
+
+/* ---------- 区块标题 ---------- */
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding:2px}
+.section-head h2{font-size:19px;font-weight:800;letter-spacing:-.02em}
+.section-head .more{font-size:12px;font-weight:600;color:var(--muted)}
+
+/* ---------- 日期条 ---------- */
+.day-col{
+  background:#fff;border-radius:18px;padding:9px 4px;
+  display:flex;flex-direction:column;align-items:center;gap:2px;
+}
+.day-col b{font-size:14px;font-weight:700}
+.day-col.is-active{background:var(--ink);color:#fff}
+.day-col.is-active b{color:#fff;font-weight:750}
+.day-col.is-active span{opacity:.68}
+
+/* ---------- 快捷宫格 ---------- */
+.quick{
+  display:flex;flex-direction:column;align-items:center;gap:7px;
+  text-align:center;
+}
+.quick-ic{
+  width:100%;height:56px;border-radius:20px;
+  display:flex;align-items:center;justify-content:center;
+  background:#fff;color:var(--ink);
+  transition:transform .15s ease;
+}
+.quick:active .quick-ic{transform:scale(.95)}
+.quick-ic i[data-icon]{width:23px;height:23px}
+.quick span{font-size:11px;font-weight:650;color:var(--ink)}
+.quick .q1{background:var(--ph-3)}
+.quick .q2{background:var(--ph-1)}
+.quick .q3{background:var(--ph-2)}
+.quick .q4{background:var(--ph-pink)}
+.quick .q5{background:var(--ph-blue)}
+.quick .q6{background:var(--ph-mint)}
+
+/* ---------- 横向卡片 ---------- */
+.hscroll{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 6px;-webkit-overflow-scrolling:touch}
+.card{
+  flex:none;border-radius:var(--radius);background:#fff;
+  padding:14px;width:150px;
+}
+.card .t-caption{color:rgba(18,18,20,.6)}
+.add-btn{
+  width:30px;height:30px;border-radius:50%;
+  background:var(--ink);color:#fff;
+  display:inline-flex;align-items:center;justify-content:center;flex:none;
+}
+.add-btn i[data-icon]{width:16px;height:16px}
+
+/* ---------- 分段控件 ---------- */
+.segmented{
+  display:flex;gap:2px;padding:3px;border-radius:999px;background:#d8d8d4;
+}
+.segmented button{
+  flex:1;height:34px;border-radius:999px;
+  font-size:12px;font-weight:650;color:rgba(18,18,20,.6);
+  display:flex;align-items:center;justify-content:center;gap:5px;
+  transition:background .18s ease,color .18s ease;
+}
+.segmented button.is-active{background:var(--ink);color:#fff}
+
+/* ---------- 进度条 ---------- */
+.progress{width:100%;height:7px;border-radius:999px;background:rgba(18,18,20,.12);overflow:hidden}
+.progress>i{display:block;height:100%;border-radius:999px;background:var(--ink)}
+.progress.on-light{background:rgba(255,255,255,.3)}
+
+/* ---------- 按钮 ---------- */
+.btn{
+  height:var(--btn-h);border-radius:var(--btn-radius);
+  background:var(--btn-bg);color:var(--ink);
+  font-size:var(--btn-size);font-weight:var(--btn-weight);letter-spacing:var(--btn-tracking);
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:0 22px;transition:transform .15s ease, opacity .15s ease;
+}
+.btn:active{transform:scale(.97)}
+.btn.is-ink{background:var(--ink);color:#fff}
+.btn.is-green{background:var(--ph-3);color:var(--ink)}
+.btn.is-block{width:100%}
+.btn.is-sm{height:34px;font-size:12px;padding:0 14px}
+
+/* ---------- 输入 ---------- */
+.input{
+  width:100%;height:46px;border-radius:var(--input-radius);
+  background:#fff;border:0;padding:0 16px;
+  font-size:14px;font-family:inherit;color:var(--ink);
+}
+.input::placeholder{color:#9a9a96}
+.input:focus{outline:2px solid rgba(18,18,20,.15)}
+
+/* ---------- 开关 ---------- */
+.switch{width:44px;height:26px;border-radius:999px;background:#d8d8d4;position:relative;transition:background .2s}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.switch.is-on{background:var(--ink)}
+.switch.is-on::after{transform:translateX(18px)}
+
+/* ---------- 底部胶囊导航 ---------- */
+.tabbar{
+  position:fixed;left:50%;bottom:18px;transform:translateX(-50%);
+  width:calc(100% - 28px);max-width:402px;
+  padding:6px;border-radius:999px;border:0;
+  background:var(--tabbar-bg);
+  display:flex;gap:2px;z-index:60;
+  box-shadow:0 14px 32px -10px rgba(0,0,0,.35);
+}
+.tab{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:6px;
+  height:46px;border-radius:999px;
+  color:rgba(255,255,255,.62);font-size:12px;font-weight:600;
+  transition:background .2s ease,color .2s ease,flex .2s ease;
+  min-width:0;
+}
+.tab span{display:none;white-space:nowrap}
+.tab i[data-icon]{width:20px;height:20px}
+.tab.is-active{background:#fff;color:var(--ink);flex:1.55;padding:0 14px}
+.tab.is-active span{display:inline}
+
+/* ---------- 顶部栏 ---------- */
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px}
+.topbar .avatar{--size:42px;border:2px solid #fff}
+
+/* ---------- 分隔 ---------- */
+.divider{height:1px;background:var(--line);width:100%}
+
+/* ---------- 内容遮罩/渐变 ---------- */
+.img-cover{background-size:cover;background-position:center;background-repeat:no-repeat}
+
+/* ---------- 底部播放条 ---------- */
+.playbar{
+  position:fixed;left:50%;bottom:92px;transform:translateX(-50%);
+  width:calc(100% - 28px);max-width:402px;z-index:50;
+  background:var(--ink);color:#fff;border-radius:999px;
+  padding:8px 10px 8px 18px;display:flex;align-items:center;gap:12px;
+  box-shadow:0 16px 32px -12px rgba(0,0,0,.4);
+}
+.playbar .play{
+  width:44px;height:44px;border-radius:50%;
+  background:var(--ph-3);color:var(--ink);
+  display:flex;align-items:center;justify-content:center;flex:none;
+}
+
+/* ---------- 首页 Hero 3D 宠物 ---------- */
+.luna-3d{
+  position:relative;width:100%;height:100%;border-radius:26px;overflow:hidden;
+  background:transparent;
+}
+.luna-3d canvas{display:block;width:100%!important;height:100%!important}
+
+/* PETA 3D 草地场景容器 */
+[data-peta-scene]{position:relative;overflow:hidden}
+[data-peta-scene] canvas{display:block;width:100%!important;height:100%!important}
+
+/* PETA 智能服装 3D 展示容器 */
+[data-vest3d]{position:relative;overflow:hidden}
+[data-vest3d] canvas{display:block;width:100%!important;height:100%!important}
+/* 模型加载失败时退回原来的图片卡片 */
+.luna-3d.is-fallback{
+  background-size:cover;background-position:center;
+  border:3px solid rgba(255,255,255,.55);
+  box-shadow:0 16px 26px -12px rgba(48,32,120,.5);
+}
+
+/* ---------- 动画 ---------- */
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.is-spin{animation:spin 3.2s linear infinite}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.animate-rise{animation:rise .5s cubic-bezier(.22,1,.36,1) both}
+.animate-float{animation:floaty 4s ease-in-out infinite}
+.pulse-dot{width:8px;height:8px;border-radius:50%;background:#34c759;animation:pulse 1.8s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+
+@media (max-width:400px){
+  .page{padding:16px 12px 14px}
+  .tabbar{width:calc(100% - 24px)}
+}
